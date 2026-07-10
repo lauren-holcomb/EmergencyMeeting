@@ -6,4 +6,4 @@ round 2 Among
 Crew status: 
 - Navigation:
 - Cafeteria: 
-- Reactor: 
+- Reactor: Filling in reactor status line to show error -jack 
