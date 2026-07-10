@@ -4,6 +4,6 @@ round 2 Among
 # AmongIT
 
 Crew status: 
-- Navigation:
+- Navigation: CLEAR
 - Cafeteria: 
 - Reactor: 
