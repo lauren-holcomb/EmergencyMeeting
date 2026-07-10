@@ -4,6 +4,6 @@ round 2 Among
 # AmongIT
 
 Crew status: 
-- Navigation:
-- Cafeteria: 
-- Reactor: Filling in reactor status line to show error -jack 
+- Cafeteria: clearer than windex on a screen door.
+- Navigation: CLEAR
+- Reactor: 
