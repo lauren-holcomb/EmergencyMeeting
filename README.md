@@ -5,5 +5,5 @@ round 2 Among
 
 Crew status: 
 - Navigation:
-- Cafeteria: 
+- Cafeteria: clearer than windex on a screen door.
 - Reactor: 
